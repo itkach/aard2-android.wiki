@@ -6,7 +6,7 @@ Here are some basic instructions for the app, addressing Aard2-Beginners, which 
 
 ## Installation
 
-Aard2 is not yet on Google Play, you have to install it [from here (Github)](https://github.com/itkach/aard2-android/releases).
+Aard2 is running on Android 4.03 and above. As it is not yet on Google Play, you have to install it [from here (Github)](https://github.com/itkach/aard2-android/releases).
 You need to allow installation of "Unknown sources" if you want to install Aard2, e.g. see here:
 http://www.cnet.com/how-to/how-to-install-apps-outside-of-google-play/
 
