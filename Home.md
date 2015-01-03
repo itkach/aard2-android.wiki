@@ -1,5 +1,7 @@
 Welcome to the aard2-android wiki!
 
+Aard2 is a simple and fast dictionnary reader for large dictionnaries. Aard2 for Android is a successor to Aard Dictionary for Android. It comes with redesigned user interface, bookmarks, history and a better dictionary storage format which allow additionnal functions like picture download.
+
 Here are some basic instructions for the app, addressing Aard2-Beginners, which just don't know about Aard2 and want to give it a try.
 
 ## Installation
