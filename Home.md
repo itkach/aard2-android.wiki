@@ -54,7 +54,9 @@ If you want to delete any entry, long tap on it and you can use the Garbage-Icon
 ## User Styles
 
 "User Styles" is a feature for advanced users, who know about CSS. So this chapter is a bit more a technical description with less basic explanations.
+
 In Aard 2 it is possible to use an own Stylesheet (CSS-file) to change the design of the dictionaries' contents.
+
 You can use your own rules and save them to a css-file. You can choose this file now in the settings-tab of Aard 2 by hitting the "Plus"-Icon and choose them with the file-chooser of your system.
 Here is a screenshot:
 
@@ -70,5 +72,7 @@ Download aard2-web (it is a Java application) to your computer from:
 https://github.com/itkach/aard2-web
 
 and open a slob-file with this basic tool. Here you can use Firefox and all its css developer tools to find the right css for your dictionary. The css are the same for aard2-web and Aard 2 app on Android.
+
+You will need to read the explanations on the README.org of Aard2 for Web, to get aard2-web running. It is explained there.
 
 
