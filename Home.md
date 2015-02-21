@@ -25,7 +25,7 @@ Either you let Aard 2 find them automatically or you manually can select them in
 To let Aard 2 search them automatically, you do the following:
 If you tap the Dictionary-Tab, this is the tab with the book-icon, in the center you see a button 'Find Dictionaries' (or the same function, on the right top you will see a Sync-Icon, two circled arrows). You tap this button and wait till Aard2 searched through the whole sd-cards. Without any dictionary it will look like this: 
 
-![Dictionary Tab, empty](http://abload.de/img/clipboard-hp61000guaoebso4.jpg)
+![Dictionary Tab, empty](http://abload.de/img/clipboard-hp4272rhkrh.jpg)
 
 The search could take a while, depending on your device's speed and the size of your sd-cards. You will read:
 
