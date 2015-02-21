@@ -51,4 +51,24 @@ The maximum amount of entries is limited to hundred, same as the Bookmarks.
 
 If you want to delete any entry, long tap on it and you can use the Garbage-Icon to delete it. You also can check more entries or you tap the Checked-Icon beside the Garbage-Icon to check all and delete them.
 
+## User Styles
+
+"User Styles" is a feature for advanced users, who know about CSS. So this chapter is a bit more a technical description with less basic explanations.
+In Aard 2 it is possible to use an own Stylesheet (CSS-file) to change the design of the dictionaries' contents.
+You can use your own rules and save them to a css-file. You can choose this file now in the settings-tab of Aard 2 by hitting the "Plus"-Icon and choose them with the file-chooser of your system.
+Here is a screenshot:
+
+![Settings Tab](http://abload.de/img/clipboard-p10820rkuwc.jpg)
+
+You can see the "Plus"-Icon and the "Garbage"-Icon for the User Styles list.
+If the css-file is in the list, you can choose it in a dictionary through the menu button and the "Style..." submenu.
+You cannot make changes to the css-file after the import, if you want to change their content (the css-rules) you need to delete it through the "Garbage"-Icon and reload it with the "Plus"-Icon after you made the changes.
+So this could be a very slow thing to find the best rules but there is a way to get it faster:
+
+Download aard2-web (it is a Java application) to your computer from:
+
+https://github.com/itkach/aard2-web
+
+and open a slob-file with this basic tool. Here you can use Firefox and all its css developer tools to find the right css for your dictionary. The css are the same for aard2-web and Aard 2 app on Android.
+
 
