@@ -6,10 +6,9 @@ Here are some basic instructions for the app, addressing Aard2-Beginners, which 
 
 ## Installation
 
-Aard 2 is running on Android 4.03 and above. As it is not yet on Google Play officially, you have to install it [from here (Github)](https://github.com/itkach/aard2-android/releases).
-You need to allow installation of "Unknown sources" if you want to install Aard2, e.g. see here:
+Aard 2 is running on Android 4.03 and above. You can install it from Google Play or you can install it [from here (Github)](https://github.com/itkach/aard2-android/releases).
+You need to allow installation of "Unknown sources" if you want to install Aard2 from github, e.g. see here:
 http://www.cnet.com/how-to/how-to-install-apps-outside-of-google-play/
-Aard 2 is also available in Play Store Beta channel, you can get it by joining beta testers at https://play.google.com/apps/testing/itkach.aard2
 
 To use Aard2 you need dictionaries, without a dictionary Aard2 is useless.
 These dictionary-files have the file-ending slob. In other words: Aard2 can read slob-files. [Read here](https://github.com/itkach/slob) about slob.
