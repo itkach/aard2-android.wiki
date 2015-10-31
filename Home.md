@@ -14,7 +14,7 @@ To use Aard2 you need dictionaries, without a dictionary Aard2 is useless.
 These dictionary-files have the file-ending slob. In other words: Aard2 can read slob-files. [Read here](https://github.com/itkach/slob) about slob.
 You can get dictionaries from:
 https://github.com/itkach/slob/wiki/Dictionaries
-You can download dictionaries first, save them to your phone and install Aard2 after or vice versa. So as dictionaries can be very large files, best is to begin with downloading them first. (It is highly recommended to use a BitTorrent client. That way you also contribute to the project by letting other Aard users download from your computer. You can find the appropriate .torrent files or magnet links in the download section.) You can put them on your phone in any directory you want, you can save them to your internal or, if available, external sd-card, there is no difference for Aard2.
+You can download dictionaries first, save them to your phone and install Aard2 after or vice versa. So as dictionaries can be very large files, best is to begin with downloading them first. (It is highly recommended to use a BitTorrent client. That way you also contribute to the project by letting other Aard users download from your computer. You can find the appropriate .torrent files or magnet links in the download section.) You can put the dictionaries on your phone in any directory you want, you can save them to your internal or, if available, external sd-card, there is no difference for Aard2.
 
 ## Dictionaries
 
