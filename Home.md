@@ -4,6 +4,8 @@ Aard2 is a simple and fast dictionnary reader for large dictionnaries. Aard2 for
 
 Here are some basic instructions for the app, addressing Aard2-Beginners, which just don't know about Aard2 and want to give it a try.
 
+Please read also the [README.org](https://github.com/itkach/aard2-android/blob/master/README.org) with more detailed explanations about the features of Aard2.
+
 ## Installation
 
 Aard 2 is running on Android 4.03 and above. You can install it from Google Play or you can install it [from here (Github)](https://github.com/itkach/aard2-android/releases).
